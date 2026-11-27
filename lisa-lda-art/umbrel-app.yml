@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: lisa-lda-art
+category: files
+name: Lisa Drew Art Control Center
+version: "0.1.0"
+tagline: Control Center for the LisaDrewArtPrints shop
+description: >-
+  Personal self-hosted Control Center for the LisaDrewArtPrints Etsy shop.
+  Runs from a locally built image on this Umbrel (localhost:5000/control-center:umbrel).
+developer: Lisa
+website: ""
+dependencies: []
+repo: ""
+support: ""
+port: 3215
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submitter: Lisa
+submission: ""
+icon: https://raw.githubusercontent.com/lisadrewphotos/umbrel-lisa-apps/main/lisa-lda-art/icon.svg

@@ -1,0 +1,33 @@
+version: "3.7"
+services:
+  app_proxy:
+    environment:
+      APP_HOST: lisa-lda-art_web_1
+      APP_PORT: 3210
+  web:
+    image: localhost:5000/control-center:umbrel
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 1m
+    ports:
+      - "127.0.0.1:3216:3210"
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+      - ${APP_DATA_DIR}/agent/claude:/Users/lisadrew/.claude
+      - ${APP_DATA_DIR}/agent/codex:/Users/lisadrew/.codex
+      - type: bind
+        source: /home/umbrel/drive/lda
+        target: "/Users/lisadrew/Library/CloudStorage/GoogleDrive-lisadrewphotos@gmail.com/My Drive/02 Lisa Drew Art"
+        bind:
+          propagation: rslave
+    environment:
+      CONTROL_CENTER_DATA_DIR: /data
+      CONTROL_CENTER_SECRET_KEY: ${APP_SEED}
+      CONTROL_CENTER_KEYCHAIN_BACKGROUND_ENABLED: "1"
+      HOME: /Users/lisadrew
+      CONTROL_CENTER_ALLOWED_HOSTS: "100.122.14.54,umbrel.local"
+      CONTROL_CENTER_ETSY_SHOP: "LisaDrewArtPrints"
+      CONTROL_CENTER_ETSY_SHOP_ID: "0"
+      CONTROL_CENTER_ETSY_CALLBACK: "https://lisadrew.art/etsy-control-center-return.html"
+      CONTROL_CENTER_ART_ROOT: "/Users/lisadrew/Library/CloudStorage/GoogleDrive-lisadrewphotos@gmail.com/My Drive/02 Lisa Drew Art"
+      NEXT_TELEMETRY_DISABLED: "1"
