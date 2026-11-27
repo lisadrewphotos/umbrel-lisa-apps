@@ -22,6 +22,7 @@ services:
           propagation: rslave
     environment:
       CONTROL_CENTER_DATA_DIR: /data
+      CONTROL_CENTER_SESSION_MINUTES: "240"
       CONTROL_CENTER_SECRET_KEY: ${APP_SEED}
       CONTROL_CENTER_KEYCHAIN_BACKGROUND_ENABLED: "1"
       HOME: /Users/lisadrew
