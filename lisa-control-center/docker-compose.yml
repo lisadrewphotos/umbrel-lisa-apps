@@ -9,6 +9,8 @@ services:
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
+    ports:
+      - "127.0.0.1:3214:3210"
     volumes:
       - ${APP_DATA_DIR}/data:/data
       - ${APP_DATA_DIR}/agent/claude:/Users/lisadrew/.claude
@@ -25,6 +27,8 @@ services:
           propagation: rslave
     environment:
       CONTROL_CENTER_DATA_DIR: /data
+      CONTROL_CENTER_SECRET_KEY: ${APP_SEED}
+      CONTROL_CENTER_KEYCHAIN_BACKGROUND_ENABLED: "1"
       HOME: /Users/lisadrew
       CONTROL_CENTER_ALLOWED_HOSTS: "100.122.14.54,umbrel.local"
       NEXT_TELEMETRY_DISABLED: "1"
