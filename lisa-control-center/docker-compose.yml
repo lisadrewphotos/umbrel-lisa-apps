@@ -5,8 +5,7 @@ services:
       APP_HOST: lisa-control-center_web_1
       APP_PORT: 3210
   web:
-    image: control-center:umbrel
-    pull_policy: never
+    image: localhost:5000/control-center:umbrel
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
