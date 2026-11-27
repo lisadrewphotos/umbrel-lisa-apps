@@ -27,6 +27,7 @@ services:
       HOME: /Users/lisadrew
       CONTROL_CENTER_ALLOWED_HOSTS: "100.122.14.54,umbrel.local"
       CONTROL_CENTER_ETSY_SHOP: "LisaDrewArtPrints"
+      CONTROL_CENTER_LOCAL_ORIGIN: "http://127.0.0.1:3215"
       CONTROL_CENTER_ETSY_SHOP_ID: "0"
       CONTROL_CENTER_ETSY_CALLBACK: "https://lisadrew.art/etsy-control-center-return.html"
       CONTROL_CENTER_ART_ROOT: "/Users/lisadrew/Library/CloudStorage/GoogleDrive-lisadrewphotos@gmail.com/My Drive/02 Lisa Drew Art/Lisa Drew Art Prints"

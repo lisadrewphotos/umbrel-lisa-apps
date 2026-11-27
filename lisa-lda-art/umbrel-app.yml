@@ -2,7 +2,7 @@ manifestVersion: 1
 id: lisa-lda-art
 category: files
 name: Lisa Drew Art Control Center
-version: "0.1.1"
+version: "0.1.2"
 tagline: Control Center for the LisaDrewArtPrints shop
 description: >-
   Personal self-hosted Control Center for the LisaDrewArtPrints Etsy shop.
