@@ -2,7 +2,7 @@ manifestVersion: 1
 id: lisa-control-center
 category: files
 name: Control Center
-version: "0.3.3"
+version: "0.3.4"
 tagline: Lisa's studio dashboard
 description: >-
   Personal self-hosted Control Center dashboard. Runs from a locally built

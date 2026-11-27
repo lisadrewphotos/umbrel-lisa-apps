@@ -11,6 +11,8 @@ services:
     stop_grace_period: 1m
     volumes:
       - ${APP_DATA_DIR}/data:/data
+      - ${APP_DATA_DIR}/agent/claude:/Users/lisadrew/.claude
+      - ${APP_DATA_DIR}/agent/codex:/Users/lisadrew/.codex
       - type: bind
         source: /home/umbrel/drive/lrt
         target: "/Users/lisadrew/Library/CloudStorage/GoogleDrive-lisadrewphotos@gmail.com/My Drive/02 Lisa Drew Art/The Art of Lisa's Road Trip"
