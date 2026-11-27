@@ -1,0 +1,18 @@
+version: "3.7"
+services:
+  app_proxy:
+    environment:
+      APP_HOST: lisa-control-center_web_1
+      APP_PORT: 3210
+  web:
+    image: control-center:umbrel
+    pull_policy: never
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 1m
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      CONTROL_CENTER_DATA_DIR: /data
+      CONTROL_CENTER_ALLOWED_HOSTS: "100.122.14.54,umbrel.local"
+      NEXT_TELEMETRY_DISABLED: "1"

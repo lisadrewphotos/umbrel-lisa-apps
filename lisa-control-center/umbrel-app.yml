@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: lisa-control-center
+category: files
+name: Control Center
+version: "0.3.1"
+tagline: Lisa's studio dashboard
+description: >-
+  Personal self-hosted Control Center dashboard. Runs from a locally built
+  image on this Umbrel (control-center:umbrel).
+developer: Lisa
+website: ""
+dependencies: []
+repo: ""
+support: ""
+port: 3210
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submitter: Lisa
+submission: ""
+icon: https://raw.githubusercontent.com/lisadrewphotos/umbrel-lisa-apps/main/lisa-control-center/icon.svg
