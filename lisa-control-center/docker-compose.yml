@@ -11,7 +11,18 @@ services:
     stop_grace_period: 1m
     volumes:
       - ${APP_DATA_DIR}/data:/data
+      - type: bind
+        source: /home/umbrel/drive/lrt
+        target: "/Users/lisadrew/Library/CloudStorage/GoogleDrive-lisadrewphotos@gmail.com/My Drive/02 Lisa Drew Art/The Art of Lisa's Road Trip"
+        bind:
+          propagation: rslave
+      - type: bind
+        source: /home/umbrel/drive/studio-ops
+        target: "/Users/lisadrew/Library/CloudStorage/GoogleDrive-lisadrewphotos@gmail.com/My Drive/Lisa AI Studio Ops"
+        bind:
+          propagation: rslave
     environment:
       CONTROL_CENTER_DATA_DIR: /data
+      HOME: /Users/lisadrew
       CONTROL_CENTER_ALLOWED_HOSTS: "100.122.14.54,umbrel.local"
       NEXT_TELEMETRY_DISABLED: "1"
